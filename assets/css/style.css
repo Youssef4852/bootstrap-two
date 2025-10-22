@@ -1,0 +1,225 @@
+:root {
+  --main-color: #e84d3c;
+  --main-alt-color: #cf4233;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  border: none;
+  outline: none;
+  text-decoration: none;
+  text-shadow: none;
+  box-shadow: none;
+  color: inherit;
+  transition: 0.3s ease;
+}
+body {
+  font-family: "Open Sans", sans-serif;
+  scroll-behavior: smooth;
+}
+img {
+  max-width: 100%;
+  user-select: none;
+}
+img.animated {
+  animation: imgAnimated-Top-Left 2s linear infinite;
+}
+@keyframes imgAnimated-Top-Left {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+img.animated:hover {
+  animation-play-state: paused;
+}
+img:active {
+  pointer-events: none;
+}
+::selection {
+  background-color: var(--main-color);
+  color: #fff;
+}
+.main-heading {
+  font-weight: bold;
+  font-size: 35px;
+  border: 2px solid var(--main-color);
+  padding: 7px 20px;
+  border-radius: 5px;
+  width: fit-content;
+  margin: 0 auto 80px;
+  cursor: pointer;
+}
+.main-heading span {
+  color: var(--main-color);
+}
+.main-heading:hover span {
+  color: #000;
+}
+.main-heading:hover {
+  background-color: var(--main-color);
+  color: #fff;
+}
+section:not(.home) {
+  padding: 100px 0;
+}
+/* Component */
+.c-main {
+  color: var(--main-color);
+}
+.bg-main {
+  background-color: var(--main-color);
+}
+.bg-main:hover {
+  background-color: var(--main-alt-color);
+}
+.bg-main:active {
+  background-color: var(--main-color) !important;
+  border-color: var(--main-color) !important;
+}
+.btn-outline-main {
+  border: 1px solid var(--main-color);
+  color: var(--main-color);
+}
+.btn-outline-main:hover {
+  color: #fff;
+  background-color: var(--main-color);
+}
+.btn-outline-main:active {
+  color: var(--main-color) !important;
+  border-color: var(--main-color) !important;
+}
+/* Header */
+header {
+  z-index: 9999;
+  padding: 10px 25px;
+}
+header .logo h2 {
+  font-size: 35px;
+}
+header nav a:hover {
+  color: var(--main-color);
+}
+header .btn button {
+  background-color: #f1f1f1;
+  width: 45px;
+  height: 45px;
+  border: 1px solid #e0e0e0;
+}
+header .btn button i {
+  font-size: 22px;
+}
+header .btn button:hover i {
+  color: var(--main-color);
+}
+/* Home */
+.home {
+  min-height: 70vh;
+}
+.home .image {
+  width: 50%;
+}
+@media (min-width: 992px) {
+  .home .text,
+  .home .image {
+    width: 45%;
+  }
+}
+/* About */
+.about {
+  background-color: #f9f9f9;
+}
+.about .text {
+  background-color: #e84d3c1c;
+  border-radius: 10px;
+  padding: 30px;
+}
+.about .boxs .box {
+  background-color: #e84d3c2d;
+  filter: blur(0.8px);
+  border-radius: 10px;
+  padding: 15px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+.about .boxs .box i {
+  background-color: var(--main-color);
+  color: #fff;
+  padding: 11px 20px;
+  border-radius: 10px;
+  display: block;
+  width: fit-content;
+  font-size: 30px;
+}
+.about .boxs .box:hover {
+  background-color: #e84d3c57;
+  filter: blur(1px);
+}
+.about .boxs .box p {
+  margin-bottom: 0 !important;
+}
+.about .image {
+  width: 100%;
+}
+@media (min-width: 992px) {
+  .about .text,
+  .about .image {
+    flex-basis: 50%;
+  }
+}
+/* Portfolio */
+.portfolio .card {
+  background-color: #e84d3c13;
+  filter: blur(0.7px);
+  padding: 0.1px;
+  cursor: pointer;
+}
+.portfolio .card:hover {
+  filter: blur(1px);
+  background-color: #e84d3c2c;
+}
+.portfolio .card .card-body .subtitle i {
+  width: 40px;
+  height: 40px;
+}
+.portfolio .card .card-body .subtitle i:hover {
+  background-color: var(--main-color);
+  color: #fff;
+}
+/* Contact */
+.contact {
+  background-color: #f9f9f9;
+}
+.contact form {
+  max-width: 992px;
+  margin: 0 auto;
+}
+.contact form textarea {
+  height: 150px;
+  resize: none;
+}
+.contact form input:focus,
+.contact form textarea:focus {
+  border-color: var(--main-color);
+  box-shadow: 0 0 0 4px rgba(253, 69, 13, 0.25);
+}
+.contact form .form-check input:checked {
+  background-color: var(--main-color);
+  border-color: var(--main-alt-color);
+}
+/* Footer */
+footer {
+  background-color: #333;
+}
+footer i {
+  color: #fff;
+  cursor: pointer;
+}
+footer i:hover {
+  color: var(--main-color);
+}

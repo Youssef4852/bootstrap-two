@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Normalize Css Link -->
+    <link rel="stylesheet" href="assets/css/normalize.css" />
+    <!-- Bootstrap Link CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <!-- Style Css Link -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- Bootstrap Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <!-- Google Font (Open Sans Font) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header bg-light w-100 position-fixed top-0">
+      <div
+        class="container d-flex justify-content-between flex-column flex-sm-row"
+      >
+        <a
+          href="#"
+          class="logo c-main navbar-brand d-flex align-items-center justify-content-center justify-content-sm-start"
+          ><h2 class="fw-bold">Youssef</h2></a
+        >
+        <nav
+          class="navbar gap-4 justify-content-center justify-content-sm-between"
+        >
+          <a href="#home" class="c-main fw-bold text-decoration-none">Home</a>
+          <a href="#about" class="text-decoration-none text-black">About</a>
+          <a href="#portfolio" class="text-decoration-none text-black">Portfolio</a>
+          <a href="#contact" class="text-decoration-none text-black">Contact</a>
+        </nav>
+        <div class="btn d-none d-lg-flex gap-3 align-items-center">
+          <button class="rounded-circle">
+            <i class="bi bi-door-open-fill"></i>
+          </button>
+          <button class="rounded-circle">
+            <i class="bi bi-person-circle"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main -->
+
+    <main>
+      <!-- Home -->
+
+      <section class="home d-flex align-items-center" id="home">
+        <div
+          class="container flex-column gap-5 flex-lg-row d-flex justify-content-between align-items-center"
+        >
+          <div class="text text-lg-start text-center">
+            <h5 class="c-main">Front-End Developer</h5>
+            <h1 class="fw-bold">
+              Welocme To <span class="c-main">The</span> Web
+            </h1>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt
+              molestiae ipsum architecto excepturi quisquam sequi, veritatis
+              atque, voluptas accusamus amet suscipit ut explicabo.
+            </p>
+            <button class="btn bg-main text-light">Learn More</button>
+          </div>
+          <div class="image">
+            <img class="animated" src="assets/image/home.svg" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+
+      <section class="about" id="about">
+        <h2 class="main-heading">About <span>Us</span></h2>
+        <div
+          class="container d-flex flex-column-reverse flex-xl-row justify-content-between align-items-center"
+        >
+          <div class="image">
+            <img class="animated" src="assets/image/about.svg" alt="" />
+          </div>
+          <div class="text text-center text-lg-start">
+            <h2 class="fw-bold">Web Developer & Ui/Ux</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque
+              aut similique nobis quos ipsa iste.
+            </p>
+            <div class="boxs d-flex gap-3">
+              <div class="box">
+                <i class="bi bi-window-dock mb-3 m-auto m-lg-0 mb-lg-3"></i>
+                <h3>Web Developer</h3>
+                <p>
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                  Pariatur, rerum!
+                </p>
+              </div>
+              <div class="box">
+                <i class="bi bi-tablet mb-3 m-auto m-lg-0 mb-lg-3"></i>
+                <h3>Mobile Develop</h3>
+                <p>
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                  Pariatur, rerum!
+                </p>
+              </div>
+            </div>
+            <button class="btn bg-main text-light">More Us</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio -->
+      <section class="portfolio" id="portfolio">
+        <h2 class="main-heading">Portfolio <span>Us</span></h2>
+        <div class="container">
+            <div class="row gap-3 p-3">
+
+                <div class="card border-0">
+                    <img class="card-img-top d-none d-md-block" src="assets/image/portfolio-1.jpeg" />
+                    <img class="card-img-top d-block d-md-none" src="assets/image/portfolio-1-mobile.jpeg" />
+                    <div class="card-body">
+                        <div class="subtitle d-flex justify-content-between align-items-center">
+                            <h6 class="c-main">develop and design</h6>
+                            <i class="bi bi-arrow-right-circle d-flex align-items-center justify-content-center rounded-circle fs-3"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Web Developer</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis, dicta?</p>
+                            <button class="btn btn-outline-main">More Read</button>
+                        </div>
+                    </div>
+                </img>
+            </div>
+
+            <div class="col-md card border-0">
+                    <img class="card-img-top m-0 p-0" src="assets/image/portfolio-2.jpeg" />
+                    <div class="card-body">
+                        <div class="subtitle d-flex justify-content-between align-items-center">
+                            <h6 class="c-main">develop and design</h6>
+                            <i class="bi bi-arrow-right-circle d-flex align-items-center justify-content-center rounded-circle fs-3"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Web Developer</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis, dicta?</p>
+                            <button class="btn btn-outline-main">More Read</button>
+                        </div>
+                    </div>
+                </img>
+            </div>
+
+            <div class="col-md card border-0">
+                    <img class="card-img-top" src="assets/image/portfolio-3.jpeg" />
+                    <div class="card-body">
+                        <div class="subtitle d-flex justify-content-between align-items-center">
+                            <h6 class="c-main">develop and design</h6>
+                            <i class="bi bi-arrow-right-circle d-flex align-items-center justify-content-center rounded-circle fs-3"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Web Developer</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis, dicta?</p>
+                            <button class="btn btn-outline-main">More Read</button>
+                        </div>
+                    </div>
+                </img>
+            </div>
+        </div>
+    </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact" id="contact">
+        <h2 class="main-heading">Contact <span>Us</span></h2>
+        <div class="container">
+            <form>
+                <div class="field-group d-block d-lg-flex justify-content-between gap-3">
+                    <div class="input-label w-100 mb-3 mb-lg-0">
+                        <label class="form-label" for="firstName">First Name*</label>
+                        <input type="text" name="first" class="form-control" id="firstName">
+                    </div>
+                    <div class="input-label w-100">
+                        <label class="form-label" for="lastName">Last Name*</label>
+                        <input type="text" name="last" class="form-control" id="lastName">
+                    </div>
+                </div>
+                <div class="field-group d-block d-lg-flex justify-content-between gap-3">
+                    <div class="input-label w-100  mt-3">
+                        <label class="form-label" for="email">Email Address*</label>
+                        <input type="email" name="email" class="form-control" id="email">
+                    </div>
+                    <div class="input-label w-100  mt-3">
+                        <label class="form-label" for="subject">Your Subject*</label>
+                        <input type="text" name="subject" class="form-control" id="subject">
+                    </div>
+                </div>
+
+                <div class="textarea mt-3">
+                    <label for="textarea" class="form-label">Your Message*</label>
+                    <textarea name="message" id="" class="form-control"></textarea>
+                </div>
+                <div class="form-check mt-3">
+                    <label for="check" class="form-label"><input type="checkbox" id="check" class="form-check-input"> Check pressure required</label>
+                </div>
+                <button class="btn bg-main text-light">Submit</button>
+            </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="footer p-3">
+        <div class="container d-flex flex-column-reverse flex-md-row justify-content-between align-items-center gap-3">
+            <p class="mb-0 text-light fs-5"><a href="#" class="c-main text-decoration-none">Youssef</a> &copy; 2025 All Right Reserved.</p>
+        <a href="#"><i class="bi bi-arrow-up-square-fill fs-2"></i></a>
+        </div>
+    </footer>
+
+    <!-- Script File Source -->
+    <script src="assets/js/script.js"></script>
+    <!-- Bootstrap Link JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
