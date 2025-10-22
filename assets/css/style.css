@@ -45,6 +45,14 @@ img:active {
   background-color: var(--main-color);
   color: #fff;
 }
+::-webkit-scrollbar{
+    background-color: #fff;
+    width: 8px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: var(--main-color);
+    border-radius: 8px;
+}
 .main-heading {
   font-weight: bold;
   font-size: 35px;
